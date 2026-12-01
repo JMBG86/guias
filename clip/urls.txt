@@ -1,1 +1,2 @@
-musica.mp3 https://elevenlabsusercontent.com/database/workspace/54f4ee9e534e4bd98e3ca57ec931c94f/content_generation/P0CEQjEbj3c5vRAaocDJ/L334auQ17pTR8djsYrSF/content.mp3?Expires=1796126400&KeyName=assets-cdn-key-1&Signature=0AteMY1P_pnArRXFgeJp6S7ON2M=
+fim3.jpg https://openrouter.ai/api/v1/images/media/2Wy6aaEsau-gh1WQZpBVhqmuL37w9sSdTJ_doz_fQ7Q
+fim4.jpg https://openrouter.ai/api/v1/images/media/3uf3PkPJgaZQxOUfqkc71Iq2WEfaA5PGJyi-nq-H0ng
