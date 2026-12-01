@@ -1,0 +1,27 @@
+name: baixar-videos
+on:
+  push:
+    branches: [trt-clip-assets]
+    paths: [clip/urls.txt]
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descarregar vídeos
+        run: |
+          mkdir -p clip/video
+          while read -r nome url; do
+            [ -z "$nome" ] && continue
+            curl -sSfL -o "clip/video/$nome" "$url"
+            ls -la "clip/video/$nome"
+          done < clip/urls.txt
+      - name: Guardar no ramo
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add clip/video
+          git commit -m "Vídeos gerados (temporário)" || echo "nada a guardar"
+          git push
