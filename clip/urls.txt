@@ -1,1 +1,1 @@
-x3.mp4 https://openrouter.ai/api/v1/videos/media/CWNOlFGaq9_GzZ6xpo2WjXMV8eClOKadrvuV3QtCV9s
+inicio3.jpg https://openrouter.ai/api/v1/images/media/DWeddEcf7ce4Gf_vCcOxONlPPDZmighOoLHnIL-p3LE
